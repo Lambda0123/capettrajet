@@ -166,3 +166,9 @@ nav a{
 .vehicle-secondary-photo img{width:100%;max-height:360px;object-fit:cover;display:block}
 .payment-qr{width:210px!important;max-width:100%!important;height:auto!important;display:block!important;margin:16px auto!important}
 @media(max-width:760px){.construction-banner{font-size:11px!important;padding:8px 7px!important}.header-inner{height:68px!important;min-height:68px!important}.brand-logo{width:108px!important;max-width:108px!important;max-height:54px!important}nav{gap:10px!important;overflow-x:auto!important}nav a{font-size:12px!important}}
+
+/* Identité VTC avec Tonton Claude et masquage des QR codes */
+.brand-label{display:block;color:#f5f0e6;font-size:17px;line-height:1.05;font-weight:600;white-space:nowrap;letter-spacing:.01em}
+.brand-label strong{color:#c9a45a;font-size:19px}
+.footer-brand{display:block;color:#c9a45a;font-size:19px;font-weight:800;margin-bottom:12px}
+.payment-qr,.qr-placeholder,.qr-box{display:none!important}

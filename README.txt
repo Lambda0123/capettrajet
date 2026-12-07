@@ -1,4 +1,4 @@
-CAP & TRAJET VTC — VERSION 3
+VTC avec Tonton Claude — VERSION 3
 
 Cette version comprend :
 - Logo CAP & TRAJET intégré.
